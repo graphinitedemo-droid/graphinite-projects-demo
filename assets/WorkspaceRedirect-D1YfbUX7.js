@@ -1,0 +1,1 @@
+import{at as e,jt as t,r as n}from"./index-jAFCHFhK.js";import{t as r}from"./ProjectGate-CweqQJ89.js";var i=e();function a(){let{current:e}=n();return i.jsx(r,{title:`Project workspace`,children:()=>e?i.jsx(t,{to:`/workspace/${e.projectId}`,replace:!0}):null})}export{a as default};
